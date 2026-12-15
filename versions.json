@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-15T21:34:00Z",
+  "latest": {
+    "version": "v1",
+    "release_tag": "models-v1",
+    "files": []
+  }
+}
