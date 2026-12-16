@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T13:26:00Z",
+  "updated_at": "2026-12-16T18:36:00Z",
   "latest": {
-    "version": "v2",
+    "version": "v3",
     "release_tag": "models-v1",
     "id": "whisper-small-egy",
     "label": "عربي مصري (محسّن)",
     "engine": "whisper_cpp",
     "files": [
       {
-        "name": "ggml-small-egy-v5-q5_0.bin",
-        "url": "https://www.kaggle.com/api/v1/datasets/download/soundtextapp/soundtext-models/ggml-small-egy-v5-q5_0.bin",
+        "name": "ggml-small-egy-v6-q5_0.bin",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/soundtextapp/soundtext-models/ggml-small-egy-v6-q5_0.bin?datasetVersionNumber=2",
         "bytes": 175209680,
-        "sha256": "528184dddc1b4addf4630172ccb29cecf878b629b6b05ffdca3e54b85905f345"
+        "sha256": "1183396159d51ffa25b0292ff2b2e240be502d5bf83960c3de36f78792f2341f"
       }
     ]
   }
