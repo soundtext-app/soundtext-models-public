@@ -3,7 +3,7 @@
   "updated_at": "2026-12-16T13:26:00Z",
   "latest": {
     "version": "v2",
-    "release_tag": "models-v2",
+    "release_tag": "models-v1",
     "id": "whisper-small-egy",
     "label": "عربي مصري (محسّن)",
     "engine": "whisper_cpp",
